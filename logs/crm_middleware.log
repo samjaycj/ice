@@ -1,0 +1,219 @@
+[2025-08-06 09:35:13,524] INFO ICE.views - Received API call: source=Digital, bb_id=CEN2139411, new_package=Web Family Plus
+[2025-08-06 09:35:13,766] DEBUG ICE.views - Constructed CRM payload: {
+  "ModifyOrder_Input": {
+    "Mode": "Async",
+    "AssetNumber": "1-3831566909",
+    "AssetIntegrationId": "1-1RD7RY5",
+    "AccountId": "1-1QPWZT0",
+    "listOfSltOrderEntryHeadlessIo": {
+      "OrderHeader": {
+        "sLTSourceofRequest": "Digital",
+        "sLTOrderSubType": "Modification",
+        "sLTOrderSubtypeCondition": "Feature modification",
+        "listOfLineItem": {
+          "LineItem": {
+            "product": "BB_SLT BroadBand Service",
+            "sLTConfgrtorOpendFlg": "Y",
+            "actionCode": "Update",
+            "listOfLineItemAttribute": {
+              "LineItemAttribute": [
+                {
+                  "displayName": "BB_Package_Name",
+                  "name": "BB_Package_Name",
+                  "cfgStateCode": "User Requested Item",
+                  "value": "Web Family Plus",
+                  "actionCode": "Update"
+                },
+                {
+                  "displayName": "BB Package Category",
+                  "name": "BB Package Category",
+                  "cfgStateCode": "User Requested Item",
+                  "value": "Volume Based"
+                }
+              ]
+            },
+            "LineItem": [
+              {
+                "product": "BB Package Name",
+                "cfgStateCode": "User Requested Item",
+                "LineItem": [
+                  {
+                    "product": "Web Family Plus",
+                    "prodItemId": "1-826BLY",
+                    "productPortId": "1-82588V",
+                    "cfgStateCode": "User Requested Item",
+                    "deliveryStatus": "Add",
+                    "listOfLineItemAttribute": {
+                      "LineItemAttribute": [
+                        {
+                          "displayName": "slt_temp_attr",
+                          "name": "slt_temp_attr",
+                          "cfgStateCode": "User Requested Item",
+                          "value": "Web Family Plus"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "product": "Web Life",
+                    "cfgStateCode": "Engine Picked",
+                    "deliveryStatus": "Delete"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+[2025-08-06 09:35:14,657] DEBUG ICE.views - CRM response status: 200
+[2025-08-06 09:35:14,657] DEBUG ICE.views - CRM response body: {"ModifyOrder_Output":{"BatchValidationCustomizeMessage":"","BatchValidationRequiredAttributesMessage":"","DVMReturnCode":"","DVMReturnMessage":"","Error_spcCode":"","Error_spcMessage":"This operation is not allowed. There is an InProgress Order with OrderId: 1-1RE1GQT for this item or its components.","Fulfillment_spcMode":"","Mode":"Async","Order_spcNumber":"","OrderId":"","OrderOrganizationRowId":"","ReqId":"","ServiceRequestId":""}}
+[2025-08-06 09:35:14,658] WARNING ICE.views - CRM returned error: This operation is not allowed. There is an InProgress Order with OrderId: 1-1RE1GQT for this item or its components.
+[2025-08-06 14:52:54,367] INFO ICE.services.bb_package_change - Received API call: source=Digital, bb_id=CEN2139411, new_package=Web Family Plus
+[2025-08-06 14:52:55,233] DEBUG ICE.services.bb_package_change - Constructed CRM payload: {
+  "ModifyOrder_Input": {
+    "Mode": "Async",
+    "AssetNumber": "1-3831566909",
+    "AssetIntegrationId": "1-1RD7RY5",
+    "AccountId": "1-1QPWZT0",
+    "listOfSltOrderEntryHeadlessIo": {
+      "OrderHeader": {
+        "sLTSourceofRequest": "Digital",
+        "sLTOrderSubType": "Modification",
+        "sLTOrderSubtypeCondition": "Feature modification",
+        "listOfLineItem": {
+          "LineItem": {
+            "product": "BB_SLT BroadBand Service",
+            "sLTConfgrtorOpendFlg": "Y",
+            "actionCode": "Update",
+            "listOfLineItemAttribute": {
+              "LineItemAttribute": [
+                {
+                  "displayName": "BB_Package_Name",
+                  "name": "BB_Package_Name",
+                  "cfgStateCode": "User Requested Item",
+                  "value": "Web Family Plus",
+                  "actionCode": "Update"
+                },
+                {
+                  "displayName": "BB Package Category",
+                  "name": "BB Package Category",
+                  "cfgStateCode": "User Requested Item",
+                  "value": "Volume Based"
+                }
+              ]
+            },
+            "LineItem": [
+              {
+                "product": "BB Package Name",
+                "cfgStateCode": "User Requested Item",
+                "LineItem": [
+                  {
+                    "product": "Web Family Plus",
+                    "prodItemId": "1-826BLY",
+                    "productPortId": "1-82588V",
+                    "cfgStateCode": "User Requested Item",
+                    "deliveryStatus": "Add",
+                    "listOfLineItemAttribute": {
+                      "LineItemAttribute": [
+                        {
+                          "displayName": "slt_temp_attr",
+                          "name": "slt_temp_attr",
+                          "cfgStateCode": "User Requested Item",
+                          "value": "Web Family Plus"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "product": "Web Life",
+                    "cfgStateCode": "Engine Picked",
+                    "deliveryStatus": "Delete"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+[2025-08-06 14:52:56,415] DEBUG ICE.services.bb_package_change - CRM response status: 200
+[2025-08-06 14:52:56,417] DEBUG ICE.services.bb_package_change - CRM response body: {"ModifyOrder_Output":{"BatchValidationCustomizeMessage":"","BatchValidationRequiredAttributesMessage":"","DVMReturnCode":"","DVMReturnMessage":"","Error_spcCode":"","Error_spcMessage":"This operation is not allowed. There is an InProgress Order with OrderId: 1-1RE1GQT for this item or its components.","Fulfillment_spcMode":"","Mode":"Async","Order_spcNumber":"","OrderId":"","OrderOrganizationRowId":"","ReqId":"","ServiceRequestId":""}}
+[2025-08-06 14:52:56,417] WARNING ICE.services.bb_package_change - CRM returned error: This operation is not allowed. There is an InProgress Order with OrderId: 1-1RE1GQT for this item or its components.
+[2025-08-06 14:53:14,546] INFO ICE.services.bb_package_change - Received API call: source=Digital, bb_id=CEN2139411, new_package=Web Family Plus
+[2025-08-06 14:53:15,119] DEBUG ICE.services.bb_package_change - Constructed CRM payload: {
+  "ModifyOrder_Input": {
+    "Mode": "Async",
+    "AssetNumber": "1-3831566909",
+    "AssetIntegrationId": "1-1RD7RY5",
+    "AccountId": "1-1QPWZT0",
+    "listOfSltOrderEntryHeadlessIo": {
+      "OrderHeader": {
+        "sLTSourceofRequest": "Digital",
+        "sLTOrderSubType": "Modification",
+        "sLTOrderSubtypeCondition": "Feature modification",
+        "listOfLineItem": {
+          "LineItem": {
+            "product": "BB_SLT BroadBand Service",
+            "sLTConfgrtorOpendFlg": "Y",
+            "actionCode": "Update",
+            "listOfLineItemAttribute": {
+              "LineItemAttribute": [
+                {
+                  "displayName": "BB_Package_Name",
+                  "name": "BB_Package_Name",
+                  "cfgStateCode": "User Requested Item",
+                  "value": "Web Family Plus",
+                  "actionCode": "Update"
+                },
+                {
+                  "displayName": "BB Package Category",
+                  "name": "BB Package Category",
+                  "cfgStateCode": "User Requested Item",
+                  "value": "Volume Based"
+                }
+              ]
+            },
+            "LineItem": [
+              {
+                "product": "BB Package Name",
+                "cfgStateCode": "User Requested Item",
+                "LineItem": [
+                  {
+                    "product": "Web Family Plus",
+                    "prodItemId": "1-826BLY",
+                    "productPortId": "1-82588V",
+                    "cfgStateCode": "User Requested Item",
+                    "deliveryStatus": "Add",
+                    "listOfLineItemAttribute": {
+                      "LineItemAttribute": [
+                        {
+                          "displayName": "slt_temp_attr",
+                          "name": "slt_temp_attr",
+                          "cfgStateCode": "User Requested Item",
+                          "value": "Web Family Plus"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "product": "Web Life",
+                    "cfgStateCode": "Engine Picked",
+                    "deliveryStatus": "Delete"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+[2025-08-06 14:53:15,998] DEBUG ICE.services.bb_package_change - CRM response status: 200
+[2025-08-06 14:53:15,998] DEBUG ICE.services.bb_package_change - CRM response body: {"ModifyOrder_Output":{"BatchValidationCustomizeMessage":"","BatchValidationRequiredAttributesMessage":"","DVMReturnCode":"","DVMReturnMessage":"","Error_spcCode":"","Error_spcMessage":"This operation is not allowed. There is an InProgress Order with OrderId: 1-1RE1GQT for this item or its components.","Fulfillment_spcMode":"","Mode":"Async","Order_spcNumber":"","OrderId":"","OrderOrganizationRowId":"","ReqId":"","ServiceRequestId":""}}
+[2025-08-06 14:53:15,998] WARNING ICE.services.bb_package_change - CRM returned error: This operation is not allowed. There is an InProgress Order with OrderId: 1-1RE1GQT for this item or its components.
